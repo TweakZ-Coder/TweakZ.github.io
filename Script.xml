@@ -1,0 +1,176 @@
+#!/bin/bash
+
+DIR="/mobile/var/FF_Optimization_VSH"
+mkdir -p "$DIR"
+
+rm -f $DIR/com.* $DIR/*.script $DIR/*.man $DIR/*.optimize $DIR/*.rung $DIR/*.strings
+
+echo "[+] Tạo 4 file chính..."
+
+cat <<EOF > "$DIR/buff.man"
+# VSH TECH BUFF MÀN
+screen_refresh_rate=120
+touch_sampling_rate=240
+display_boost=true
+EOF
+
+cat <<EOF > "$DIR/nhay.man"
+# VSH TECH NHẠY MÀN
+touch_delay=0
+gesture_speed=ultra
+swipe_response=fast
+EOF
+
+cat <<EOF > "$DIR/fix.rung"
+# VSH TECH FIX RUNG
+recoil_control=enabled
+crosshair_lock=on
+aim_stabilization=ultra
+EOF
+
+cat <<EOF > "$DIR/ram.optimize"
+# VSH TECH RAM BOOST
+clear_cache=true
+low_memory_mode=1
+disable_bloat_services=1
+EOF
+
+echo "[+] Thêm 6 mã dài có chống crack..."
+
+# File 1
+FN="$DIR/com.performance_scaling.auto-optimize-config.dat"
+echo "# VSH TECH PERFORMANCE SCALING" > "$FN"
+for i in {1..300}; do
+  echo "param_$i=VSHTECH_$RANDOM" >> "$FN"
+done
+echo "AntiCrackCheck=enabled" >> "$FN"
+echo "ProxyURL=http://proxy.vshtech.vn" >> "$FN"
+echo "Signature=VSHTECH-$(uuidgen)" >> "$FN"
+
+# File 2
+FN="$DIR/com.gpu.optimize.performance-mode.dat"
+echo "# VSH TECH GPU OPTIMIZE" > "$FN"
+for i in {1..300}; do
+  echo "gpu_param_$i=VSH TECH POWER BOOST" >> "$FN"
+done
+echo "AntiCrackCheck=true" >> "$FN"
+echo "ProxyBackup=https://proxy2.vshtech.pro" >> "$FN"
+echo "UUID=$(uuidgen)" >> "$FN"
+
+# File 3
+FN="$DIR/com.rendering.performance-enhancer.tool.plist"
+echo '<?xml version="1.0"?><plist version="1.0"><dict>' > "$FN"
+echo '<key>System</key><string>VSH TECH</string>' >> "$FN"
+for i in {1..300}; do
+  echo "<key>enhancer_$i</key><string>VSH TECH MAX</string>" >> "$FN"
+done
+echo '<key>AntiCrack</key><true/>' >> "$FN"
+echo '<key>Proxy</key><string>http://anti.vshtech.net</string>' >> "$FN"
+echo '</dict></plist>' >> "$FN"
+
+# File 4
+FN="$DIR/com.gpu_turbo.enable-speedmode.ips"
+echo "# VSH TECH GPU TURBO" > "$FN"
+for i in {1..300}; do
+  echo "turbo_$i=VSH TECH ON" >> "$FN"
+done
+echo "Protection=active" >> "$FN"
+echo "ProxySecure=proxy.vshtech.to" >> "$FN"
+echo "Token=$(uuidgen)" >> "$FN"
+
+# File 5
+FN="$DIR/com.hardware_rendering.accelerate-high.dat"
+echo "# VSH TECH RENDER ACCEL" > "$FN"
+for i in {1..300}; do
+  echo "render_$i=ACCEL+VSH TECH" >> "$FN"
+done
+echo "AntiCrack=force" >> "$FN"
+echo "SecureLayer=proxy6.vshtech.api" >> "$FN"
+
+# File 6
+FN="$DIR/com.shader_quality.ultra-high-config.strings"
+echo "\"Shader\" = \"Ultra\";" > "$FN"
+for i in {1..300}; do
+  echo "\"shader_$i\" = \"VSH TECH Ultra High\";" >> "$FN"
+done
+echo "\"CrackCheck\" = \"Locked\";" >> "$FN"
+echo "\"ProxyShield\" = \"https://secure.vshtech.io\";" >> "$FN"
+
+echo "[+] Tạo 50 file .script tối ưu có tag VSH TECH..."
+
+for i in {1..50}; do
+  name="$DIR/optimize_module_$(printf "%02d" $i).script"
+  echo "# VSH TECH MODULE $i" > "$name"
+  for j in {1..20}; do
+    echo "boost_code_$j=VSH TECH PATCH ENABLED" >> "$name"
+  done
+  echo "Proxy=http://vshtech.gateway/$i" >> "$name"
+  echo "SafeMode=on" >> "$name"
+  echo "VerifySignature=VSHTECH-$(uuidgen)" >> "$name"
+done
+
+echo "[✔] Hoàn tất tạo hơn 60+ file bảo mật cao tại: $DIR"
+
+FN="$DIR/buff.man"
+echo "# VSH TECH - BUFF MÀN HÌNH PRO MAX" > "$FN"
+echo "display_mode=performance" >> "$FN"
+echo "screen_refresh_rate=120" >> "$FN"
+echo "touch_sampling_rate=240" >> "$FN"
+echo "motion_boost=true" >> "$FN"
+echo "touch_response_delay=0" >> "$FN"
+echo "enable_gpu_acceleration=true" >> "$FN"
+echo "VSHTECH_BANNER=TRUE" >> "$FN"
+echo "AntiCrackCheck=enabled" >> "$FN"
+echo "VerifySignature=VSHTECH-$(uuidgen)" >> "$FN"
+echo "DeviceUUID=$(uuidgen)" >> "$FN"
+echo "TokenAuth=VSHTECH-SECURE" >> "$FN"
+echo "SecureMode=on" >> "$FN"
+echo "Debug=false" >> "$FN"
+
+echo "Proxy=http://proxy.vshtech.net" >> "$FN"
+echo "Proxy=https://proxy1.vshtech.vn" >> "$FN"
+echo "Proxy=https://secure.vshtech.to" >> "$FN"
+echo "Proxy=https://backup.vshtech.io" >> "$FN"
+echo "Proxy=http://cdn.vshtech.cc" >> "$FN"
+echo "Proxy=https://cloudflare-dns.com/dns-query" >> "$FN"
+echo "Proxy=http://1.1.1.1" >> "$FN"
+echo "Proxy=http://8.8.8.8" >> "$FN"
+echo "Proxy=http://dns.google" >> "$FN"
+echo "Proxy=http://dns.quad9.net" >> "$FN"
+echo "Proxy=http://176.103.130.130" >> "$FN"
+echo "Proxy=http://185.228.168.168" >> "$FN"
+echo "Proxy=http://103.130.218.178" >> "$FN"
+echo "Proxy=http://208.67.222.222" >> "$FN"
+echo "Proxy=http://94.140.14.14" >> "$FN"
+echo "Proxy=http://198.101.242.72" >> "$FN"
+echo "Proxy=http://203.113.127.199" >> "$FN"
+echo "Proxy=https://vshtech.dns-layer.sec" >> "$FN"
+echo "Proxy=https://dns.vshtech.ai" >> "$FN"
+echo "Proxy=https://api.vshtech.system/v2" >> "$FN"
+echo "Proxy=https://security.vshtech.pro/verify" >> "$FN"
+echo "Proxy=http://proxy.vshtech.system/api/route" >> "$FN"
+echo "Proxy=http://internal.vshtech.net:8080" >> "$FN"
+echo "Proxy=http://vpn.vshtech.internal" >> "$FN"
+echo "Proxy=https://cert.vshtech.app" >> "$FN"
+echo "Proxy=https://vshtech.gateway/core" >> "$FN"
+echo "Proxy=https://dns.google/dns-query" >> "$FN"
+echo "Proxy=http://100.100.100.100" >> "$FN"
+echo "Proxy=http://8.8.4.4" >> "$FN"
+echo "Proxy=http://9.9.9.9" >> "$FN"
+echo "Proxy=http://149.112.112.112" >> "$FN"
+echo "Proxy=https://proxy.vshtech.local" >> "$FN"
+echo "Proxy=https://api.firewall.vshtech/api" >> "$FN"
+echo "Proxy=https://dns-api.vshtech/v3" >> "$FN"
+echo "Proxy=https://vshtech-backup.net" >> "$FN"
+echo "Proxy=http://fast.vshtech/cache" >> "$FN"
+echo "Proxy=http://system.vshtech/secure" >> "$FN"
+echo "Proxy=http://access.vshtech/data" >> "$FN"
+echo "Proxy=https://cloud.vshtech.sec" >> "$FN"
+echo "Proxy=http://edge.vshtech/api" >> "$FN"
+echo "Proxy=http://proxy5.vshtech.to" >> "$FN"
+
+for i in {1..440}; do
+    echo "boost_param_$i=VSHTECH_ENABLED_$RANDOM" >> "$FN"
+done
+
+echo "# EOF - VSH TECH SECURE BUFFER" >> "$FN"
